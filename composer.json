@@ -1,0 +1,37 @@
+{
+    "name": "larafony/mail-symfony",
+    "description": "Symfony Mailer transport bridge for Larafony Framework",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["larafony", "mail", "symfony", "mailer", "smtp"],
+    "authors": [
+        {
+            "name": "Larafony Team"
+        }
+    ],
+    "require": {
+        "php": "^8.6",
+        "larafony/core": "^3.0",
+        "symfony/mailer": "^7.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.4",
+        "phpstan/phpstan": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Larafony\\Mail\\Symfony\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Larafony\\Mail\\Symfony\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "analyse": "vendor/bin/phpstan analyse src --level=8"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
